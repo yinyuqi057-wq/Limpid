@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T18:16:47.221+08:00",
-  "generated_ts": 1796206607221,
+  "generated_at": "2026-12-03T22:37:24.346+08:00",
+  "generated_ts": 1796308644346,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -3209,6 +3209,24 @@
       "source": "crossref"
     },
     {
+      "id": "10.1075/tis.26040.yu",
+      "title": "Freelance translators’ techno-ambivalence in the face of GenAI’s impact on translation in the gig economy",
+      "journal": "Translation and Interpreting Studies",
+      "journalId": "tis",
+      "publisher": "John Benjamins",
+      "publisherGroup": "jb",
+      "siteUrl": "https://benjamins.com/catalog/tis",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "pubDateStr": "2026-12-03",
+      "authors": "Yu Chuan, Zeng Wenjing, Curran Nate Ming",
+      "doi": "10.1075/tis.26040.yu",
+      "articleUrl": "https://doi.org/10.1075/tis.26040.yu",
+      "keywords": [],
+      "abstract": "Abstract Like other forms of gig work, freelance translation is being affected by GenAI. Drawing on discourse-analytic-informed thematic analysis of twelve in-depth interviews, this article explores freelance translators’ feelings about the rise of GenAI tools and discusses the strategies they adopt to survive the changes that GenAI is bringing to the translation industry. We find that freelance translators’ feelings about GenAI transcend the techno-utopian/dystopian binary often represented in ",
+      "volumeStr": "",
+      "source": "crossref"
+    },
+    {
       "id": "10.1075/tis.26055.alb",
       "title": "AI-assisted Arabic localization",
       "journal": "Translation and Interpreting Studies",
@@ -3638,24 +3656,6 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "Vol. 20(2), pp. 317-328",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1075/tis.25029.vid",
-      "title": "Atmospheric translations",
-      "journal": "Translation and Interpreting Studies",
-      "journalId": "tis",
-      "publisher": "John Benjamins",
-      "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/tis",
-      "pubDate": "2025-08-05T00:00:00.000Z",
-      "pubDateStr": "2025-08-05",
-      "authors": "Vidal Claramonte Mª Carmen África",
-      "doi": "10.1075/tis.25029.vid",
-      "articleUrl": "https://doi.org/10.1075/tis.25029.vid",
-      "keywords": [],
-      "abstract": "Abstract The aim of this article is to show how sound can translate knowledge, not with words but sensorially, with the whole body. Together with the new ways of understanding translation not only through words but with the whole body and senses, the article bases its argument on the new approaches to sound and music of the so-called “Sound studies” and “Sonic art” and applies the notion of “atmosphere” to Cecilia Vicuña’s artworks. She uses her voice and the voices of others as a means to trans",
-      "volumeStr": "Vol. 20(2), pp. 169-188",
       "source": "crossref"
     }
   ]
