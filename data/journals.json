@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:37:24.346+08:00",
-  "generated_ts": 1796308644346,
+  "generated_at": "2026-12-04T21:08:26.223+08:00",
+  "generated_ts": 1796389706223,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -58,6 +58,42 @@
     ]
   },
   "articles": [
+    {
+      "id": "10.1080/0907676x.2026.2767240",
+      "title": "Translation as literary judgment: Tomris Uyar and the conditions of translational authority",
+      "journal": "Perspectives",
+      "journalId": "perspectives",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "pubDateStr": "2026-12-03",
+      "authors": "Süren Merve Sevtap",
+      "doi": "10.1080/0907676x.2026.2767240",
+      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2767240",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "pp. 1-18",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1080/0907676x.2026.2748899",
+      "title": "Tragedy as a frame: a queer reading of the early Turkish paratexts for Oscar Wilde translations",
+      "journal": "Perspectives",
+      "journalId": "perspectives",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "pubDateStr": "2026-12-03",
+      "authors": "Tellioğlu Banu",
+      "doi": "10.1080/0907676x.2026.2748899",
+      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2748899",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "pp. 1-18",
+      "source": "crossref"
+    },
     {
       "id": "10.1080/0907676x.2026.2767370",
       "title": "List of Referees 2025–2026",
@@ -470,42 +506,6 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "pp. 1-23",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1080/0907676x.2026.2734476",
-      "title": "Shaping a national image abroad: content planning in Polish Socialist periodicals for external audiences (1958–1964)",
-      "journal": "Perspectives",
-      "journalId": "perspectives",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
-      "pubDate": "2026-10-12T00:00:00.000Z",
-      "pubDateStr": "2026-10-12",
-      "authors": "Solová Regina",
-      "doi": "10.1080/0907676x.2026.2734476",
-      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2734476",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "pp. 1-18",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1080/0907676x.2026.2739015",
-      "title": "Translation studies in the age of artificial intelligence",
-      "journal": "Perspectives",
-      "journalId": "perspectives",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
-      "pubDate": "2026-10-03T00:00:00.000Z",
-      "pubDateStr": "2026-10-03",
-      "authors": "Yin Heng, Lyu Qi",
-      "doi": "10.1080/0907676x.2026.2739015",
-      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2739015",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "pp. 1-2",
       "source": "crossref"
     },
     {
@@ -2053,7 +2053,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.26025.ozc",
       "keywords": [],
       "abstract": "Abstract This article explores the applicability of Mona Baker’s idiom translation strategies, especially those from her expanded 2018 taxonomy, in Turkish-Arabic literary translation. Through a qualitative analysis of twenty purposively selected culturally and stylistically marked idioms from Araba Sevdası and its Arabic translation Shaghaf al-ʿArabah , the study examines how semantic equivalence, stylistic fidelity, and cultural resonance are preserved. The findings reveal a dominant reliance ",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 808-827",
       "source": "crossref"
     },
     {
@@ -2112,7 +2112,7 @@
     },
     {
       "id": "10.1075/babel.26218.che",
-      "title": "Review of Yang (2024):",
+      "title": "Review of Yang (2024): Triangular Translation: Gender and the Making of the Postcolonial World Between China, Europe, and the Middle East, 1880–1940",
       "journal": "Babel. Revue internationale de la traduction / International Journal of Translation / Revista Internacional de Traducción",
       "journalId": "babel",
       "publisher": "John Benjamins",
@@ -2125,7 +2125,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.26218.che",
       "keywords": [],
       "abstract": "",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 880-883",
       "source": "crossref"
     },
     {
@@ -2179,7 +2179,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.26217.gul",
       "keywords": [],
       "abstract": "",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 884-889",
       "source": "crossref"
     },
     {
@@ -2197,7 +2197,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.24185.yu",
       "keywords": [],
       "abstract": "Abstract This article applies Bourdieu’s field theory together with the concept of nested fields to examine the ethical dilemmas and power asymmetries that researchers face in translation studies. Conventional ethical frameworks typically assume that researchers exercise unidirectional power over participants. This study challenges that assumption by showing how researchers themselves may occupy vulnerable or ambivalent positions within overlapping academic, cultural, and professional fields. Dr",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 858-879",
       "source": "crossref"
     },
     {
@@ -2251,7 +2251,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.25262.jal",
       "keywords": [],
       "abstract": "Abstract When news texts are translated, their original frames undergo further recontextualization whereby they are reframed to align with the dominant ideologies of the target context. The present study explores whether such reframing in translated news influences readers’ attribution of responsibility in the Russia-Ukraine conflict and whether such effects are conditional on participants’ attitudinal stance toward Russia or Ukraine. In a between-subjects experiment, 421 Chinese university stud",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 729-752",
       "source": "crossref"
     },
     {
@@ -2269,7 +2269,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.26216.zha",
       "keywords": [],
       "abstract": "",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 890-894",
       "source": "crossref"
     },
     {
@@ -2287,7 +2287,7 @@
       "articleUrl": "https://doi.org/10.1075/babel.26069.pil",
       "keywords": [],
       "abstract": "Abstract Il presente contributo si propone di analizzare le strategie adottate nelle traduzioni italiane degli elementi culturospecifici (i realia ) presenti nei testi turistici serbi, reperibili sul sito ufficiale dell’Organizzazione Turistica Nazionale Serba. I realia reperiti nel corpus della nostra ricerca sono stati classificati nelle seguenti categorie: alimenti (cibo e bevande), tradizione, feste, toponimi, antroponimi, metafore ed espressioni fraseologiche. L’obiettivo dello studio è sta",
-      "volumeStr": "",
+      "volumeStr": "Vol. 72(6), pp. 753-775",
       "source": "crossref"
     },
     {
@@ -2791,7 +2791,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00043.fir",
       "keywords": [],
       "abstract": "Abstract Debates on translation in the digital economy frequently centre on technology and professional skills — machine-translation productivity, automation ethics, and post-editing demands — while under-examining the ownership and governance arrangements within which they operate. This article argues that translators’ working conditions are systematically associated with these institutional arrangements. Drawing on a mixed-methods doctoral study comprising a survey of 454 translators (422 plat",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 570-595",
       "source": "crossref"
     },
     {
@@ -2809,7 +2809,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00041.zwi",
       "keywords": [],
       "abstract": "Abstract To date, relatively little effort has been put into establishing clear definitions of ‘labour’ and ‘work’ in Translation Studies. The two concepts are, however, gaining more attention in the context of the precarisation of the translation profession brought about by neural machine translation specifically and (generative) artificial intelligence more generally. There is no better illustration of this precarisation than the platforms offering paid translation crowdsourcing and using mach",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 596-618",
       "source": "crossref"
     },
     {
@@ -2845,7 +2845,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00042.zwi",
       "keywords": [],
       "abstract": "",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 509-524",
       "source": "crossref"
     },
     {
@@ -2881,7 +2881,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00040.aya",
       "keywords": [],
       "abstract": "Abstract Relying on two series of interviews with interpreters from various sociocultural backgrounds working in a variety of contexts, including conference and community settings in the US, Belgium, Turkey, Germany, and Canada, this article explores how objectification of the body and interpreting intersect. Drawing on the concept of ‘aesthetic labor’, it examines the lived experiences of female interpreters in terms of appearance requirements imposed on them and argues that the rules and expec",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 639-656",
       "source": "crossref"
     },
     {
@@ -2935,7 +2935,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00039.pic",
       "keywords": [],
       "abstract": "Abstract This article explores the potential of Porter’s (1985) seminal value chain model as a new tool for the industry turn in Translation Studies. The model seeks to identify which of a business’s various functions generate the most surplus value and thereby build competitive advantage. This article applies the model to two UK-based academic translation agencies founded in the last quarter-century. It outlines the market conditions for academic translation that led the agencies to be establis",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 619-638",
       "source": "crossref"
     },
     {
@@ -2971,7 +2971,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00038.lar",
       "keywords": [],
       "abstract": "Abstract AI-powered linguistic technologies, particularly neural machine translation and generative AI, have profoundly disrupted the language services market since 2016. While demand for translation grows, it is increasingly embedded as a free, commodified feature on platforms, operated by a handful of very large tech companies. In parallel, financial value increasingly stems from data generated by user interactions and not linguistic content per se. This article examines the role of invisibili",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 525-545",
       "source": "crossref"
     },
     {
@@ -3025,7 +3025,7 @@
       "articleUrl": "https://doi.org/10.1075/target.00037.pen",
       "keywords": [],
       "abstract": "Abstract Recent technological, economic, and organisational developments have placed freelance translation in the UK under growing strain, raising critical questions about job quality, sustainability, and the continued meaningfulness of translation work. This article presents a data-driven analysis of job quality among UK-based freelance translators, bringing Translation Studies into dialogue with labour economics through the application of the European Foundation for Living and Working Conditio",
-      "volumeStr": "",
+      "volumeStr": "Vol. 38(4), pp. 546-569",
       "source": "crossref"
     },
     {
@@ -3206,6 +3206,24 @@
       "keywords": [],
       "abstract": "Abstract Translator style is one of the two major focuses of corpus-based translation studies, alongside features of translated language. A critical examination of existing definitions and studies of translator style reveals that two crucial dimensions of the concept tend to be neglected: (1) the potential for a translator’s way of translating to vary across their works and change over time, and (2) specific aspects of a translator’s style that are similar to those of other translators. This art",
       "volumeStr": "Vol. 38(3), pp. 354-390",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1075/tis.26013.lah",
+      "title": "Linguistic creativity in media localization",
+      "journal": "Translation and Interpreting Studies",
+      "journalId": "tis",
+      "publisher": "John Benjamins",
+      "publisherGroup": "jb",
+      "siteUrl": "https://benjamins.com/catalog/tis",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "pubDateStr": "2026-12-04",
+      "authors": "Lahiani Raja",
+      "doi": "10.1075/tis.26013.lah",
+      "articleUrl": "https://doi.org/10.1075/tis.26013.lah",
+      "keywords": [],
+      "abstract": "Abstract This article examines the Arabic dubbing of The Smurfs , focusing on four areas where the dubbers had to invent rather than transfer: the series’ invented vocabulary, proverbs, character names, and food references. The analysis uses three frameworks: pragmatic equivalence, cultural adaptation, and semiotic translation. Each is applied to the problems it describes best, and they are combined where a single decision admits more than one reading. The central observation concerns morphology",
+      "volumeStr": "",
       "source": "crossref"
     },
     {
@@ -3638,24 +3656,6 @@
       "keywords": [],
       "abstract": "Abstract Existing studies have employed both cross-sectional and longitudinal research designs to investigate the impact of simultaneous interpreting (SI) practice and training experience on executive functions (EFs). However, findings have been inconsistent regarding whether interpreters exhibit superior EFs compared with non-interpreters. To explore the factors contributing to these inconsistencies, the present literature review provides an overview of the relevant empirical studies that inves",
       "volumeStr": "Vol. 20(2), pp. 244-273",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1075/tis.00062.cis",
-      "title": "Visible, fictional, and cannibal (mis)translators",
-      "journal": "Translation and Interpreting Studies",
-      "journalId": "tis",
-      "publisher": "John Benjamins",
-      "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/tis",
-      "pubDate": "2025-09-09T00:00:00.000Z",
-      "pubDateStr": "2025-09-09",
-      "authors": "Cisneros Odile",
-      "doi": "10.1075/tis.00062.cis",
-      "articleUrl": "https://doi.org/10.1075/tis.00062.cis",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "Vol. 20(2), pp. 317-328",
       "source": "crossref"
     }
   ]
