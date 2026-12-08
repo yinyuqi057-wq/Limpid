@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T09:26:23.257+08:00",
-  "generated_ts": 1796693183257,
+  "generated_at": "2026-12-09T07:12:37.617+08:00",
+  "generated_ts": 1796771557617,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -3209,6 +3209,24 @@
       "source": "crossref"
     },
     {
+      "id": "10.1075/tis.25092.sve",
+      "title": "Public service interpreting in healthcare settings for Roma communities in Slovakia",
+      "journal": "Translation and Interpreting Studies",
+      "journalId": "tis",
+      "publisher": "John Benjamins",
+      "publisherGroup": "jb",
+      "siteUrl": "https://benjamins.com/catalog/tis",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "pubDateStr": "2026-12-08",
+      "authors": "Šveda Pavol, Floreková Barbara",
+      "doi": "10.1075/tis.25092.sve",
+      "articleUrl": "https://doi.org/10.1075/tis.25092.sve",
+      "keywords": [],
+      "abstract": "Abstract This exploratory qualitative study examines the linguistic and communicative barriers affecting Roma patients in Slovak healthcare and the potential role of public service interpreting (PSI) in reducing inequalities. Based on 31 semi-structured interviews with Roma community assistants and majority healthcare professionals, the research reveals persistent linguistic, cultural, and structural obstacles that hinder equitable access to care. Communication difficulties span interlingual, in",
+      "volumeStr": "",
+      "source": "crossref"
+    },
+    {
       "id": "10.1075/tis.26013.lah",
       "title": "Linguistic creativity in media localization",
       "journal": "Translation and Interpreting Studies",
@@ -3638,24 +3656,6 @@
       "keywords": [],
       "abstract": "Abstract In his polemical article “Translating into/out of one’s mother tongue: On the feasibility of translating Chinese classics into English by native Chinese translators,” Chinese scholar Pan Wenguo engages critically with the argument advanced by British sinologist A. C. Graham that “we can hardly leave translation to the Chinese” ( Graham 1965 : 37). Arguing forcefully in favor of the translation of Chinese classics by Chinese translators, Pan’s article is a seminal statement on the import",
       "volumeStr": "Vol. 20(2), pp. 296-301",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1075/tis.24100.yan",
-      "title": "Methods for exploring executive functions (EFs) in simultaneous interpreting (SI)",
-      "journal": "Translation and Interpreting Studies",
-      "journalId": "tis",
-      "publisher": "John Benjamins",
-      "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/tis",
-      "pubDate": "2025-09-09T00:00:00.000Z",
-      "pubDateStr": "2025-09-09",
-      "authors": "Yang Shuangshuang, Kruger Jan-Louis, Orlando Marc, Batchelor Jennifer",
-      "doi": "10.1075/tis.24100.yan",
-      "articleUrl": "https://doi.org/10.1075/tis.24100.yan",
-      "keywords": [],
-      "abstract": "Abstract Existing studies have employed both cross-sectional and longitudinal research designs to investigate the impact of simultaneous interpreting (SI) practice and training experience on executive functions (EFs). However, findings have been inconsistent regarding whether interpreters exhibit superior EFs compared with non-interpreters. To explore the factors contributing to these inconsistencies, the present literature review provides an overview of the relevant empirical studies that inves",
-      "volumeStr": "Vol. 20(2), pp. 244-273",
       "source": "crossref"
     }
   ]
