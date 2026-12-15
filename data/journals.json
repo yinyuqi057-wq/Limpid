@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T11:25:13.915+08:00",
-  "generated_ts": 1797218713915,
+  "generated_at": "2026-12-15T17:36:47.568+08:00",
+  "generated_ts": 1797327407568,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -58,6 +58,24 @@
     ]
   },
   "articles": [
+    {
+      "id": "10.1080/0907676x.2026.2749436",
+      "title": "The local and the global in literary translation between English and Czech: linguistic and cultural diversity",
+      "journal": "Perspectives",
+      "journalId": "perspectives",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "pubDateStr": "2026-12-14",
+      "authors": "Zehnalová Jitka",
+      "doi": "10.1080/0907676x.2026.2749436",
+      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2749436",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "pp. 1-16",
+      "source": "crossref"
+    },
     {
       "id": "10.1080/0907676x.2026.2767240",
       "title": "Translation as literary judgment: Tomris Uyar and the conditions of translational authority",
@@ -488,24 +506,6 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "pp. 1-19",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1080/0907676x.2026.2734461",
-      "title": "Mapping social networks of Chinese-English literary translation: a social network analysis of Renditions (1973–2024)",
-      "journal": "Perspectives",
-      "journalId": "perspectives",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
-      "pubDate": "2026-10-12T00:00:00.000Z",
-      "pubDateStr": "2026-10-12",
-      "authors": "Ping Yuan, Wang Kefei",
-      "doi": "10.1080/0907676x.2026.2734461",
-      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2734461",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "pp. 1-23",
       "source": "crossref"
     },
     {
