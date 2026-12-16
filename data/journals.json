@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T17:36:47.568+08:00",
-  "generated_ts": 1797327407568,
+  "generated_at": "2026-12-16T13:39:08.848+08:00",
+  "generated_ts": 1797399548848,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -599,24 +599,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.1080/1750399x.2026.2748393",
-      "title": "Upskilling language professionals: a research-informed CPD course for interlingual respeaking",
-      "journal": "The Interpreter and Translator Trainer",
-      "journalId": "itt",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/ritt20",
-      "pubDate": "2026-11-18T00:00:00.000Z",
-      "pubDateStr": "2026-11-18",
-      "authors": "Davitti Elena, Sandrelli Annalisa, Zou Yuan, Korybski Tomasz, Wallinheimo Anna-Stiina",
-      "doi": "10.1080/1750399x.2026.2748393",
-      "articleUrl": "https://doi.org/10.1080/1750399x.2026.2748393",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "Vol. 20(4), pp. 479-501",
-      "source": "crossref"
-    },
-    {
       "id": "10.1080/1750399x.2026.2747081",
       "title": "The description of diversity in media accessibility training",
       "journal": "The Interpreter and Translator Trainer",
@@ -632,6 +614,24 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "Vol. 20(4), pp. 424-441",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1080/1750399x.2026.2748393",
+      "title": "Upskilling language professionals: a research-informed CPD course for interlingual respeaking",
+      "journal": "The Interpreter and Translator Trainer",
+      "journalId": "itt",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/ritt20",
+      "pubDate": "2026-11-18T00:00:00.000Z",
+      "pubDateStr": "2026-11-18",
+      "authors": "Davitti Elena, Sandrelli Annalisa, Zou Yuan, Korybski Tomasz, Wallinheimo Anna-Stiina",
+      "doi": "10.1080/1750399x.2026.2748393",
+      "articleUrl": "https://doi.org/10.1080/1750399x.2026.2748393",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "Vol. 20(4), pp. 479-501",
       "source": "crossref"
     },
     {
