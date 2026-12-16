@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:39:08.848+08:00",
-  "generated_ts": 1797399548848,
+  "generated_at": "2026-12-17T04:50:46.382+08:00",
+  "generated_ts": 1797454246382,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -2309,6 +2309,24 @@
       "source": "crossref"
     },
     {
+      "id": "10.1075/intp.00142.cha",
+      "title": "Evaluating the quality of AI-generated simultaneous interpreting",
+      "journal": "Interpreting. International Journal of Research and Practice in Interpreting",
+      "journalId": "interpreting",
+      "publisher": "John Benjamins",
+      "publisherGroup": "jb",
+      "siteUrl": "https://benjamins.com/catalog/intp",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "pubDateStr": "2026-12-16",
+      "authors": "Chadarevian Ghada, Rosendo Lucía Ruiz, Sobrado Maider Nieves",
+      "doi": "10.1075/intp.00142.cha",
+      "articleUrl": "https://doi.org/10.1075/intp.00142.cha",
+      "keywords": [],
+      "abstract": "Abstract As technologies in speech recognition and machine translation continue to advance, their possible application in conference interpreting has attracted growing interest. This study adopted a mixed-methods approach to evaluate the automatic simultaneous interpreting produced by an AI-powered real-time platform for speeches delivered at the 77th World Health Assembly. The results show that the platform is not effective in handling a high delivery rate, accents, proper nouns, figures, compl",
+      "volumeStr": "",
+      "source": "crossref"
+    },
+    {
       "id": "10.1075/intp.00141.foo",
       "title": "Review of Rosendo (2026): Interpreting in armed conflict: Lessons from the field",
       "journal": "Interpreting. International Journal of Research and Practice in Interpreting",
@@ -2741,21 +2759,21 @@
       "source": "crossref"
     },
     {
-      "id": "10.1075/intp.00117.bro",
-      "title": "The role of expertise in coping with accents during simultaneous interpreting",
-      "journal": "Interpreting. International Journal of Research and Practice in Interpreting",
-      "journalId": "interpreting",
+      "id": "10.1075/target.25201.ni",
+      "title": "An idea whose time has come?",
+      "journal": "Target. International Journal of Translation Studies",
+      "journalId": "target",
       "publisher": "John Benjamins",
       "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/intp",
-      "pubDate": "2025-03-11T00:00:00.000Z",
-      "pubDateStr": "2025-03-11",
-      "authors": "Broś Karolina, Czarnocka-Gołębiewska Katarzyna, Mołczanow Janina, Szupica-Pyrzanowska Małgorzata",
-      "doi": "10.1075/intp.00117.bro",
-      "articleUrl": "https://doi.org/10.1075/intp.00117.bro",
+      "siteUrl": "https://benjamins.com/catalog/target",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "pubDateStr": "2026-12-16",
+      "authors": "Ni Xiaodi",
+      "doi": "10.1075/target.25201.ni",
+      "articleUrl": "https://doi.org/10.1075/target.25201.ni",
       "keywords": [],
-      "abstract": "Abstract Foreign-accented speech is one of the factors that add to the cognitive load exerted during conference interpreting. In the present study, we investigated the effect of different accents on speech processing during this task in addition to the respective roles played by language proficiency and expertise. We therefore designed a pupillometric study in which we tested both students and professional interpreters. The results show that, throughout the trial, the cognitive effort associated",
-      "volumeStr": "Vol. 27(1), pp. 52-86",
+      "abstract": "Abstract In the context of the prevailing academic imperatives of ‘publish or perish’ and ‘online or invisible’, open access (OA) is on the rise in Translation and Interpreting Studies (TIS) but remains under-researched, despite being a hot topic in other disciplines. Based on publications retrieved from the Bibliography of Interpreting and Translation (BITRA; Franco Aixelá 2001–2025 ), an ad hoc TIS database, I conducted a large-scale bibliometric study to examine the evolution and distribution",
+      "volumeStr": "",
       "source": "crossref"
     },
     {
@@ -3188,24 +3206,6 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "Vol. 38(3), pp. 490-495",
-      "source": "crossref"
-    },
-    {
-      "id": "10.1075/target.25066.sun",
-      "title": "Towards a more comprehensive theoretical framework for translator style",
-      "journal": "Target. International Journal of Translation Studies",
-      "journalId": "target",
-      "publisher": "John Benjamins",
-      "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/target",
-      "pubDate": "2026-05-08T00:00:00.000Z",
-      "pubDateStr": "2026-05-08",
-      "authors": "Sun Rui",
-      "doi": "10.1075/target.25066.sun",
-      "articleUrl": "https://doi.org/10.1075/target.25066.sun",
-      "keywords": [],
-      "abstract": "Abstract Translator style is one of the two major focuses of corpus-based translation studies, alongside features of translated language. A critical examination of existing definitions and studies of translator style reveals that two crucial dimensions of the concept tend to be neglected: (1) the potential for a translator’s way of translating to vary across their works and change over time, and (2) specific aspects of a translator’s style that are similar to those of other translators. This art",
-      "volumeStr": "Vol. 38(3), pp. 354-390",
       "source": "crossref"
     },
     {
