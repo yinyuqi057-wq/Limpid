@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:37:40.135+08:00",
-  "generated_ts": 1797698260135,
+  "generated_at": "2026-12-20T11:54:55.774+08:00",
+  "generated_ts": 1797738895774,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -1877,24 +1877,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.1075/babel.26097.pen",
-      "title": "Rethinking PSIT training for languages of lesser diffusion",
-      "journal": "Babel. Revue internationale de la traduction / International Journal of Translation / Revista Internacional de Traducción",
-      "journalId": "babel",
-      "publisher": "John Benjamins",
-      "publisherGroup": "jb",
-      "siteUrl": "https://benjamins.com/catalog/babel",
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "pubDateStr": "2026-12-17",
-      "authors": "Pena Díaz Carmen, Sanz de la Rosa Andrea",
-      "doi": "10.1075/babel.26097.pen",
-      "articleUrl": "https://doi.org/10.1075/babel.26097.pen",
-      "keywords": [],
-      "abstract": "Abstract This article examines the Erasmus+ DIALOGOS project as a case study in training for Public Service Interpreting and Translation (PSIT) in Languages of Lesser Diffusion (LLDs). It argues that training models developed for better-resourced language pairs do not transfer easily to under-resourced public service settings, where communication often depends on bilingual community members or ad hoc interpreters. Drawing on earlier project stages, summarized here as background, and on a post-co",
-      "volumeStr": "",
-      "source": "crossref"
-    },
-    {
       "id": "10.1075/babel.25227.kir",
       "title": "Evaluating Hindi/Urdu-English subtitle translations in coke studio songs",
       "journal": "Babel. Revue internationale de la traduction / International Journal of Translation / Revista Internacional de Traducción",
@@ -1909,6 +1891,24 @@
       "articleUrl": "https://doi.org/10.1075/babel.25227.kir",
       "keywords": [],
       "abstract": "Abstract In a multicultural musical context, viewers rely on subtitles to decipher lyrics and understand the song structure. The linguistic similarity between Hindi and Urdu helps reach audiences in both countries, as seen in the engagement of Coke Studio Pakistan and Coke Studio India on YouTube. Many videos feature subtitles in regional languages and English translations to improve understanding and accessibility. This study investigates whether these subtitles align with the lyrics in a way t",
+      "volumeStr": "",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1075/babel.26097.pen",
+      "title": "Rethinking PSIT training for languages of lesser diffusion",
+      "journal": "Babel. Revue internationale de la traduction / International Journal of Translation / Revista Internacional de Traducción",
+      "journalId": "babel",
+      "publisher": "John Benjamins",
+      "publisherGroup": "jb",
+      "siteUrl": "https://benjamins.com/catalog/babel",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "pubDateStr": "2026-12-17",
+      "authors": "Pena Díaz Carmen, Sanz de la Rosa Andrea",
+      "doi": "10.1075/babel.26097.pen",
+      "articleUrl": "https://doi.org/10.1075/babel.26097.pen",
+      "keywords": [],
+      "abstract": "Abstract This article examines the Erasmus+ DIALOGOS project as a case study in training for Public Service Interpreting and Translation (PSIT) in Languages of Lesser Diffusion (LLDs). It argues that training models developed for better-resourced language pairs do not transfer easily to under-resourced public service settings, where communication often depends on bilingual community members or ad hoc interpreters. Drawing on earlier project stages, summarized here as background, and on a post-co",
       "volumeStr": "",
       "source": "crossref"
     },
