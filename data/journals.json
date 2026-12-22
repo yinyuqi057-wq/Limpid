@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:49:10.054+08:00",
-  "generated_ts": 1797918550054,
+  "generated_at": "2026-12-23T02:52:23.383+08:00",
+  "generated_ts": 1797965543383,
   "metadata": {
     "total_articles": 200,
     "source_counts": {
@@ -58,6 +58,24 @@
     ]
   },
   "articles": [
+    {
+      "id": "10.1080/0907676x.2026.2778602",
+      "title": "Romanian translations of Lusophone African writers: a tale of two ideologies",
+      "journal": "Perspectives",
+      "journalId": "perspectives",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "pubDateStr": "2026-12-21",
+      "authors": "Manole Veronica",
+      "doi": "10.1080/0907676x.2026.2778602",
+      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2778602",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "pp. 1-19",
+      "source": "crossref"
+    },
     {
       "id": "10.1080/0907676x.2026.2749436",
       "title": "The local and the global in literary translation between English and Czech: linguistic and cultural diversity",
@@ -491,24 +509,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.1080/0907676x.2026.2734480",
-      "title": "The heterotopias of translation: sinophilic modernisms in transatlantic little magazines",
-      "journal": "Perspectives",
-      "journalId": "perspectives",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/rmps20",
-      "pubDate": "2026-10-12T00:00:00.000Z",
-      "pubDateStr": "2026-10-12",
-      "authors": "Lin Lynn Qingyang",
-      "doi": "10.1080/0907676x.2026.2734480",
-      "articleUrl": "https://doi.org/10.1080/0907676x.2026.2734480",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "pp. 1-19",
-      "source": "crossref"
-    },
-    {
       "id": "10.1080/1750399x.2026.2755504",
       "title": "InterpretAI: a GenAI-based tool for teaching material design in interpreter training",
       "journal": "The Interpreter and Translator Trainer",
@@ -599,24 +599,6 @@
       "source": "crossref"
     },
     {
-      "id": "10.1080/1750399x.2026.2748393",
-      "title": "Upskilling language professionals: a research-informed CPD course for interlingual respeaking",
-      "journal": "The Interpreter and Translator Trainer",
-      "journalId": "itt",
-      "publisher": "Taylor & Francis",
-      "publisherGroup": "tf",
-      "siteUrl": "https://www.tandfonline.com/journals/ritt20",
-      "pubDate": "2026-11-18T00:00:00.000Z",
-      "pubDateStr": "2026-11-18",
-      "authors": "Davitti Elena, Sandrelli Annalisa, Zou Yuan, Korybski Tomasz, Wallinheimo Anna-Stiina",
-      "doi": "10.1080/1750399x.2026.2748393",
-      "articleUrl": "https://doi.org/10.1080/1750399x.2026.2748393",
-      "keywords": [],
-      "abstract": "",
-      "volumeStr": "Vol. 20(4), pp. 479-501",
-      "source": "crossref"
-    },
-    {
       "id": "10.1080/1750399x.2026.2747081",
       "title": "The description of diversity in media accessibility training",
       "journal": "The Interpreter and Translator Trainer",
@@ -632,6 +614,24 @@
       "keywords": [],
       "abstract": "",
       "volumeStr": "Vol. 20(4), pp. 424-441",
+      "source": "crossref"
+    },
+    {
+      "id": "10.1080/1750399x.2026.2748393",
+      "title": "Upskilling language professionals: a research-informed CPD course for interlingual respeaking",
+      "journal": "The Interpreter and Translator Trainer",
+      "journalId": "itt",
+      "publisher": "Taylor & Francis",
+      "publisherGroup": "tf",
+      "siteUrl": "https://www.tandfonline.com/journals/ritt20",
+      "pubDate": "2026-11-18T00:00:00.000Z",
+      "pubDateStr": "2026-11-18",
+      "authors": "Davitti Elena, Sandrelli Annalisa, Zou Yuan, Korybski Tomasz, Wallinheimo Anna-Stiina",
+      "doi": "10.1080/1750399x.2026.2748393",
+      "articleUrl": "https://doi.org/10.1080/1750399x.2026.2748393",
+      "keywords": [],
+      "abstract": "",
+      "volumeStr": "Vol. 20(4), pp. 479-501",
       "source": "crossref"
     },
     {
